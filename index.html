@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TisdaleWinery | Premium Wines</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .title-font {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .hero-bg {
+            background:
+                linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)),
+                url('./img/Banner.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .glass {
+            backdrop-filter: blur(15px);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .fade {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all .8s ease;
+        }
+
+        .fade.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="bg-stone-950 text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-black/50 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <h1 class="text-3xl title-font font-bold text-amber-300">
+                TisdaleWinery
+            </h1>
+
+            <div class="hidden md:flex gap-8">
+                <a href="#home" class="hover:text-amber-300">Home</a>
+                <a href="#wines" class="hover:text-amber-300">Wines</a>
+                <a href="#about" class="hover:text-amber-300">About</a>
+                <a href="#contact" class="hover:text-amber-300">Contact</a>
+            </div>
+
+            <button class="bg-amber-400 text-black px-5 py-2 rounded-full font-semibold hover:bg-amber-300">
+                Shop Now
+            </button>
+
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero-bg min-h-screen flex items-center">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="max-w-3xl">
+
+                <p class="text-amber-300 uppercase tracking-[8px] mb-4">
+                    Premium Collection
+                </p>
+
+                <h1 class="title-font text-6xl md:text-8xl font-bold leading-tight">
+                    Experience Luxury
+                    Wine Like Never Before
+                </h1>
+
+                <p class="mt-6 text-lg text-gray-200">
+                    Discover handcrafted wines from the finest vineyards. Every bottle tells a story of elegance,
+                    passion and tradition.
+                </p>
+
+                <div class="mt-8 flex gap-4 flex-wrap">
+                    <button class="bg-amber-400 text-black px-8 py-4 rounded-full font-semibold hover:bg-amber-300">
+                        Explore Collection
+                    </button>
+
+                    <button
+                        class="border border-white px-8 py-4 rounded-full hover:bg-white hover:text-black transition">
+                        Learn More
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Featured Wines -->
+    <section id="wines" class="py-24 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-16 fade">
+                <h2 class="title-font text-6xl font-bold">
+                    Featured Wines
+                </h2>
+
+                <p class="text-gray-400 mt-4">
+                    Our most loved premium selections
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Bue Apis Cognac.png">
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Tisdale Reserve</h3>
+                        <p class="text-gray-400 mt-3">
+                            Rich blackberry and oak finish.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$89</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Bue Apis 3L 1.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Golden Chardonnay</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Elegant citrus and vanilla notes.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$75</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/BUE APIS 1.5L POSTER 1.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Bue Apis 750 ML.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/24 Carati.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Delius 1.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Sorba Nera 1.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Carrese 1.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Fidelis 1.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Villa Dei Greci.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/ORO 1.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-stone-900 rounded-3xl overflow-hidden transition duration-500 fade">
+                    <img
+                        src="/img/Folius 1.png">
+
+                    <div class="p-8">
+                        <h3 class="title-font text-3xl">Premium Merlot</h3>
+
+                        <p class="text-gray-400 mt-3">
+                            Smooth tannins with berry aroma.
+                        </p>
+
+                        <div class="flex justify-between mt-6">
+                            <span class="text-amber-300 text-2xl">$95</span>
+
+                            <button class="bg-amber-400 text-black px-5 py-2 rounded-full">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 bg-stone-900">
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+
+            <div class="fade">
+                <img class="rounded-3xl shadow-2xl"
+                    src="/img/Product Wine TSW-1.png">
+            </div>
+
+            <div class="fade">
+                <h2 class="title-font text-6xl font-bold">
+                    Our Heritage
+                </h2>
+
+                <p class="text-gray-300 mt-6 leading-8">
+                    At TisdaleWinery, we blend generations of winemaking tradition with modern excellence. Each bottle
+                    is crafted with passion and precision, creating unforgettable experiences for wine lovers worldwide.
+                </p>
+
+                <button class="mt-8 bg-amber-400 text-black px-8 py-4 rounded-full font-semibold">
+                    Read Story
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 px-6">
+
+        <div class="max-w-6xl mx-auto text-center">
+
+            <h2 class="title-font text-6xl font-bold fade">
+                What Customers Say
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8 mt-16">
+
+                <div class="glass rounded-3xl p-8 fade">
+                    ★★★★★
+                    <p class="mt-4">
+                        "The best wine experience I've ever had."
+                    </p>
+                </div>
+
+                <div class="glass rounded-3xl p-8 fade">
+                    ★★★★★
+                    <p class="mt-4">
+                        "Luxury, elegance and incredible taste."
+                    </p>
+                </div>
+
+                <div class="glass rounded-3xl p-8 fade">
+                    ★★★★★
+                    <p class="mt-4">
+                        "Absolutely perfect for special occasions."
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-24 bg-gradient-to-r from-amber-500 to-yellow-300 text-black">
+
+        <div class="max-w-4xl mx-auto text-center px-6">
+
+            <h2 class="title-font text-6xl font-bold">
+                Join Our Wine Club
+            </h2>
+
+            <p class="mt-4">
+                Receive exclusive offers and premium wine releases.
+            </p>
+
+            <div class="mt-8 flex flex-col md:flex-row gap-4 justify-center">
+
+                <input type="email" placeholder="Your Email" class="px-6 py-4 rounded-full w-full md:w-96">
+
+                <button class="bg-black text-white px-8 py-4 rounded-full">
+                    Subscribe
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-12 bg-black">
+
+        <div class="max-w-7xl mx-auto px-6 text-center">
+
+            <h2 class="title-font text-4xl font-bold text-amber-300">
+                TisdaleWinery
+            </h2>
+
+            <p class="text-gray-500 mt-4">
+                Crafting Premium Wines Since 1985
+            </p>
+
+            <p class="text-gray-600 mt-6">
+                © 2026 TisdaleWinery. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        });
+
+        document.querySelectorAll('.fade').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+
+</html>
